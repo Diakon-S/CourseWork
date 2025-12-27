@@ -1,0 +1,21 @@
+﻿  lab1.cpp
+C:\Users\User\source\repos\courseWork\lab1\lab1.cpp(22,30): warning C4554: "<<": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+C:\Users\User\source\repos\courseWork\lab1\lab1.cpp(45,31): warning C4554: "<<": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+C:\Users\User\source\repos\courseWork\lab1\lab1.cpp(110,28): warning C4554: "<<": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+C:\Users\User\source\repos\courseWork\lab1\lab1.cpp(129,30): warning C4554: "<<": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+C:\Users\User\source\repos\courseWork\lab1\lab1.cpp(173,30): warning C4554: "<<": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+C:\Users\User\source\repos\courseWork\lab1\lab1.cpp(203,32): warning C4554: "<<": проверьте приоритет операторов на ошибки; для уточнения приоритета используйте скобки
+  lab2.cpp
+C:\Users\User\source\repos\courseWork\lab2\lab2.cpp(165,19): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+C:\Users\User\source\repos\courseWork\lab2\lab2.cpp(288,29): warning C4244: инициализация: преобразование "double" в "int", возможна потеря данных
+C:\Users\User\source\repos\courseWork\lab2\lab2.cpp(305,35): warning C4244: инициализация: преобразование "double" в "int", возможна потеря данных
+  lab3.cpp
+C:\Users\User\source\repos\courseWork\lab3\lab3.cpp(331,29): warning C4244: +=: преобразование "double" в "int", возможна потеря данных
+C:\Users\User\source\repos\courseWork\lab3\lab3.cpp(332,29): warning C4244: -=: преобразование "double" в "int", возможна потеря данных
+C:\Users\User\source\repos\courseWork\lab3\lab3.cpp(333,29): warning C4244: *=: преобразование "double" в "int", возможна потеря данных
+C:\Users\User\source\repos\courseWork\lab3\lab3.cpp(334,29): warning C4244: /=: преобразование "double" в "int", возможна потеря данных
+C:\Users\User\source\repos\courseWork\lab3\lab3.cpp(355,13): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  lab4.cpp
+  Создание кода...
+C:\Users\User\source\repos\courseWork\lab1\lab1.cpp(233,1): warning C4715: lab1::main: значение возвращается не при всех путях выполнения
+  courseWork.vcxproj -> C:\Users\User\source\repos\courseWork\x64\Debug\courseWork.exe
